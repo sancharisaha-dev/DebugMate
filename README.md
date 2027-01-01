@@ -14,7 +14,8 @@ DebugMate is a gamified error tracker. Paste a stack trace or upload a log, and 
 
 ## Demo
 
-![Catching and defeating a bug](docs/demo.mp4)
+https://github.com/user-attachments/assets/4800ab34-c6f0-4565-ae8f-5707967c9169
+
 
 ## Key features
 
